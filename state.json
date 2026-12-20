@@ -1,19 +1,4 @@
 {
- "greenhouse:5420338008": {
-  "id": "greenhouse:5420338008",
-  "title": "Associate, Clients, Global Client Solutions",
-  "company": "WPP Media",
-  "location": "London, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5420338008",
-  "posted": "2026-09-15",
-  "source": "greenhouse",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
  "greenhouse:5482994008": {
   "id": "greenhouse:5482994008",
   "title": "Associate, Data Engineering, UK (Entry Level)",
@@ -29,22 +14,37 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "greenhouse:5498733008": {
-  "id": "greenhouse:5498733008",
-  "title": "Associate, Programmatic, UK",
+ "greenhouse:5158971008": {
+  "id": "greenhouse:5158971008",
+  "title": "Associate, Social, UK",
   "company": "WPP Media",
-  "location": "London, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5498733008",
-  "posted": "2026-12-09",
+  "location": "Manchester, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5158971008",
+  "posted": "2026-03-30",
   "source": "greenhouse",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "",
+  "region": "R",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
+ "workday:/job/London/PR-Account-Executive_JR0102716": {
+  "id": "workday:/job/London/PR-Account-Executive_JR0102716",
+  "title": "PR Account Executive",
+  "company": "Havas",
+  "location": "London",
+  "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/London/PR-Account-Executive_JR0102716",
+  "posted": "2026-12-17",
+  "source": "workday",
   "salary": null,
   "salary_min": null,
   "snippet": "",
   "region": "L",
   "categories": [
-   "Programmatic / ad ops"
+   "Client services"
   ],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
  "workday:/job/London/Account-Executive_JR0102190-1": {
   "id": "workday:/job/London/Account-Executive_JR0102190-1",
@@ -112,204 +112,20 @@
   ],
   "first_seen": "2026-12-06"
  },
- "workday:/job/London/AV-Account-Executive_JR0100918": {
-  "id": "workday:/job/London/AV-Account-Executive_JR0100918",
-  "title": "AV Account Executive",
-  "company": "Havas",
-  "location": "London",
-  "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/London/AV-Account-Executive_JR0100918",
-  "posted": "2026-11-24",
-  "source": "workday",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "",
-  "region": "L",
-  "categories": [
-   "Client services",
-   "OOH / TV / AV / print"
-  ],
-  "first_seen": "2026-11-29"
- },
- "workday:/job/London/Biddable-Executive_JR0101865-1": {
-  "id": "workday:/job/London/Biddable-Executive_JR0101865-1",
-  "title": "Biddable Executive",
-  "company": "Havas",
-  "location": "London",
-  "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/London/Biddable-Executive_JR0101865-1",
-  "posted": "2026-11-23",
-  "source": "workday",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "",
-  "region": "L",
-  "categories": [
-   "Paid search / PPC"
-  ],
-  "first_seen": "2026-11-29"
- },
- "workday:/job/London/ABM---Tech-Partnerships-Executive_JR0090103-2": {
-  "id": "workday:/job/London/ABM---Tech-Partnerships-Executive_JR0090103-2",
-  "title": "ABM & Tech Partnerships Executive",
-  "company": "Havas",
-  "location": "London",
-  "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/London/ABM---Tech-Partnerships-Executive_JR0090103-2",
-  "posted": "2026-11-13",
-  "source": "workday",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
- "jibe:178354": {
-  "id": "jibe:178354",
-  "title": "Analyst (Media)",
-  "company": "Publicis Groupe - Digitas UK",
-  "location": "London",
-  "url": "https://careers.publicisgroupe.com/jobs/178354?lang=en-us",
-  "posted": "2026-10-21",
-  "source": "jibe",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Experience level: Entry. Company description At Digitas, we harness the power of connection to make positive impact everyday. We have a relentless focus on creating connections to help our clients\u2019 businesses grow, connecting diverse people, id\u2026",
-  "region": "L",
-  "categories": [
-   "Planning / strategy"
-  ],
-  "first_seen": "2026-10-30"
- },
- "jibe:183497": {
-  "id": "jibe:183497",
-  "title": "Account Executive, Partnerships",
-  "company": "Publicis Groupe - 160over90",
-  "location": "London",
-  "url": "https://careers.publicisgroupe.com/jobs/183497?lang=en-us",
-  "posted": "2026-11-17",
-  "source": "jibe",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Experience level: Junior / Mid-Level. Company description 160over90 is an award-winning global marketing agency which forges stronger human connections and creates shared moments where people feel something real. With over 600 thinkers, doers, and makers ac\u2026",
-  "region": "L",
-  "categories": [
-   "Client services"
-  ],
-  "first_seen": "2026-11-23"
- },
- "jibe:173403": {
-  "id": "jibe:173403",
-  "title": "Financial Planning and Analysis Analyst",
-  "company": "Publicis Groupe - Epsilon",
-  "location": "London",
-  "url": "https://careers.publicisgroupe.com/jobs/173403?lang=en-us",
-  "posted": "2026-11-03",
-  "source": "jibe",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Experience level: Intermediate. Overview See how Epsilon powers connected marketing by unlocking the full potential of data and identity. How You\u2019ll Make an Impact Epsilon is seeking a highly analytical and commercially minded FP&A Analyst to join our\u2026",
-  "region": "L",
-  "categories": [
-   "Planning / strategy"
-  ],
-  "first_seen": "2026-11-09"
- },
- "jibe:178754": {
-  "id": "jibe:178754",
-  "title": "Client Development Associate",
-  "company": "Publicis Groupe - CJ",
-  "location": "London",
-  "url": "https://careers.publicisgroupe.com/jobs/178754?lang=en-us",
-  "posted": "2026-10-22",
-  "source": "jibe",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Experience level: Entry. Company description As part of Publicis Groupe, CJ Affiliate is the leader in Global Affiliate Marketing. We take pride in our innovative technology, comprehensive data solutions and our people. We equip our teams with \u2026",
-  "region": "L",
-  "categories": [
-   "Client services"
-  ],
-  "first_seen": "2026-10-30"
- },
- "jibe:189434": {
-  "id": "jibe:189434",
-  "title": "Media Buying Account Executive (Entry Level)",
-  "company": "Publicis Groupe - Zenith UK",
-  "location": "London",
-  "url": "https://careers.publicisgroupe.com/jobs/189434?lang=en-us",
-  "posted": "2026-12-09",
-  "source": "jibe",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Experience level: Entry. Company description Zenith is the ROI agency. We help brands make Bold Moves in communications to drive profitable, measurable growth. At Zenith, Bold Moves are big, brave shifts to strategy, data, audience or activatio\u2026",
-  "region": "L",
-  "categories": [
-   "Client services"
-  ],
-  "first_seen": "2026-12-13"
- },
- "jibe:185039": {
-  "id": "jibe:185039",
-  "title": "Media Performance Executive (Entry Level)",
-  "company": "Publicis Groupe - Starcom",
-  "location": "London",
-  "url": "https://careers.publicisgroupe.com/jobs/185039?lang=en-us",
-  "posted": "2026-12-09",
-  "source": "jibe",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Experience level: Entry. Company description With a history that dates back over 80 years, Starcom is a global communications planning and media leader. We are an agency still grounded in our founding principle that people are at the centre of \u2026",
-  "region": "L",
-  "categories": [
-   "Planning / strategy"
-  ],
-  "first_seen": "2026-12-13"
- },
- "jibe:177357": {
-  "id": "jibe:177357",
-  "title": "Associate Programmatic Trader",
-  "company": "Publicis Groupe - Epsilon",
-  "location": "London",
-  "url": "https://careers.publicisgroupe.com/jobs/177357?lang=en-us",
-  "posted": "2026-10-12",
-  "source": "jibe",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Experience level: Entry. Company Description See how Epsilon powers connected marketing by unlocking the full potential of data and identity. Overview How You\u2019ll Make an Impact We're looking for an ambitious graduate eager to build a successful\u2026",
-  "region": "L",
-  "categories": [
-   "Programmatic / ad ops"
-  ],
-  "first_seen": "2026-10-30"
- },
- "jibe:192009": {
-  "id": "jibe:192009",
-  "title": "Campaign Operations Associate",
-  "company": "Publicis Groupe - Epsilon",
-  "location": "London",
-  "url": "https://careers.publicisgroupe.com/jobs/192009?lang=en-us",
-  "posted": "2026-12-09",
-  "source": "jibe",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Experience level: Entry. Company Description See how Epsilon powers connected marketing by unlocking the full potential of data and identity. Overview As an Associate Campaign Operations Manager, you'll play an integral role in helping our glob\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
- "teamtailor:18fdf0a4-e78b-41c9-b7f7-3a7bb7947778": {
-  "id": "teamtailor:18fdf0a4-e78b-41c9-b7f7-3a7bb7947778",
-  "title": "Digital Media Graduate Programme (4-Month Graduate Programme)",
+ "teamtailor:f4ad1685-9f2f-445a-9ae1-ceb8ee812631": {
+  "id": "teamtailor:f4ad1685-9f2f-445a-9ae1-ceb8ee812631",
+  "title": "Social Media & Content Executive/Graduate - Theatre and Live Entertainment",
   "company": "AKA UK",
   "location": "London",
-  "url": "https://careers.akauk.com/jobs/8871950-digital-media-graduate-programme-4-month-graduate-programme",
-  "posted": "2026-12-11",
+  "url": "https://careers.akauk.com/jobs/8895499-social-media-content-executive-graduate-theatre-and-live-entertainment",
+  "posted": "2026-12-16",
   "source": "teamtailor",
   "salary": null,
   "salary_min": null,
-  "snippet": "About AKA AKA is one of the world's leading entertainment marketing agencies, creating campaigns for theatre, live entertainment, museums, galleries, attractions, film and music. From the West End's biggest shows to some of the UK's most recognised cultural organisations, we hel\u2026",
+  "snippet": "AKA is one of the world's leading entertainment marketing agencies, creating campaigns for theatre, live entertainment, museums, galleries, attractions, film and music. From the West End's biggest shows to some of the UK's most recognised cultural organisations, we help bring au\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
  "teamtailor:02555d34-69b1-4ec3-8b71-523be8c0d8fe": {
   "id": "teamtailor:02555d34-69b1-4ec3-8b71-523be8c0d8fe",
@@ -357,23 +173,6 @@
    "Client services"
   ],
   "first_seen": "2026-10-30"
- },
- "teamtailor:c6b3417c-a766-4e9f-a18e-a49d0d509e01": {
-  "id": "teamtailor:c6b3417c-a766-4e9f-a18e-a49d0d509e01",
-  "title": "Account Executive",
-  "company": "krow group",
-  "location": "London",
-  "url": "https://themissiongroup-bray-leino-agency.teamtailor.com/jobs/8583110-account-executive",
-  "posted": "2026-10-21",
-  "source": "teamtailor",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "We\u2019re looking for an Account Executive with a proactive, can-do attitude to join the team working on one of our largest and most high-profile accounts \u2013 Post Office. This is a fantastic opportunity to grow your career within an established full-service creative agency, playing a\u2026",
-  "region": "L",
-  "categories": [
-   "Client services"
-  ],
-  "first_seen": "2026-12-06"
  },
  "careers-page:https://jobs.reachplc.com/job-description/id/744000166009549": {
   "id": "careers-page:https://jobs.reachplc.com/job-description/id/744000166009549",
@@ -536,35 +335,35 @@
   "categories": [],
   "first_seen": "2026-10-30"
  },
- "reed:57651530": {
-  "id": "reed:57651530",
-  "title": "Marketing Coordinator EMEA",
-  "company": "Wild Berry Associates ",
-  "location": "London",
-  "url": "https://www.reed.co.uk/jobs/marketing-coordinator-emea/57651530",
-  "posted": "2026-12-04",
+ "reed:57685993": {
+  "id": "reed:57685993",
+  "title": "Marketing, Customer Support & Office Coordinator",
+  "company": "Hiring People",
+  "location": "Kingston Upon Thames",
+  "url": "https://www.reed.co.uk/jobs/marketing-customer-support-office-coordinator/57685993",
+  "posted": "2026-12-15",
   "source": "reed",
-  "salary": "\u00a3115",
-  "salary_min": null,
-  "snippet": "This is an exciting opportunity for a Marketing Coordinator to support the delivery of film marketing campaigns across the EMEA region. Working with media, digital and marketing teams, you'll coordinate campaign assets, approvals, presentations, screenings, and partnership activ\u2026",
+  "salary": "\u00a332,000\u2013\u00a334,000",
+  "salary_min": 32000,
+  "snippet": "About Fashionizer Fashionizer is an award-winning uniform design business with over 30 years' experience creating bespoke collections for leading luxury hotels and international brands, including The Ritz London, Belmond and Cartier. The Opportunity We are looking for a proactiv\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
- "reed:57642603": {
-  "id": "reed:57642603",
-  "title": "Creative Project Coordinator - Creative Studio #Online #Music #brand",
-  "company": "Creative Recruitment",
+ "reed:57685500": {
+  "id": "reed:57685500",
+  "title": "Marketing Coordinator",
+  "company": "C&C Search Ltd",
   "location": "London",
-  "url": "https://www.reed.co.uk/jobs/creative-project-coordinator-creative-studio-online-music-brand/57642603",
-  "posted": "2026-12-02",
+  "url": "https://www.reed.co.uk/jobs/marketing-coordinator/57685500",
+  "posted": "2026-12-15",
   "source": "reed",
-  "salary": "\u00a3200\u2013\u00a3220",
-  "salary_min": null,
-  "snippet": "Creative Project Coordinator (Studio Traffic) 200 per day (Umbrella) | Hybrid Working | Immediate Start | Ongoing Contract We are seeking an experienced Creative Project Coordinator to join a dynamic in-house creative studio, supporting the seamless delivery of brand, design and\u2026",
+  "salary": "\u00a330,000\u2013\u00a335,000",
+  "salary_min": 30000,
+  "snippet": "Working closely with experienced Marketing Managers and Specialists Gain exposure to a broad range of marketing activities Digital campaigns, content creation, events, communications and projects! Job Title: Marketing Coordinator Salary: 30,000\u2013 35,000 Location: City of London H\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
  "reed:57664122": {
   "id": "reed:57664122",
@@ -598,6 +397,36 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
+ "reed:57689774": {
+  "id": "reed:57689774",
+  "title": "Marketing Executive - Mass Fundraising Acquisition",
+  "company": "British Heart Foundation",
+  "location": "London",
+  "url": "https://www.reed.co.uk/jobs/marketing-executive-mass-fundraising-acquisition/57689774",
+  "posted": "2026-12-16",
+  "source": "reed",
+  "salary": "\u00a328,000\u2013\u00a330,000",
+  "salary_min": 28000,
+  "snippet": "We're looking for a creative marketer to help attract new supporters to British Heart Foundation (BHF), you'll deliver campaigns that inspire more people to support BHF, helping fund the research that powers life-saving breakthrough. About the role This is an exciting fixed term\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
+ "reed:57688237": {
+  "id": "reed:57688237",
+  "title": "BD & Marketing Executive - mid tier law firm",
+  "company": "Norfolk Capsey",
+  "location": "London",
+  "url": "https://www.reed.co.uk/jobs/bd-marketing-executive-mid-tier-law-firm/57688237",
+  "posted": "2026-12-15",
+  "source": "reed",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Business Development & Marketing Executive London | Hybrid working \u2013 3 days a week in the office | Competitive salary and excellent benefits An exciting opportunity has arisen for a Business Development & Marketing Executive to join a highly regarded, Top 100 City law firm with \u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
  "reed:57664042": {
   "id": "reed:57664042",
   "title": "Digital Marketing Executive",
@@ -609,21 +438,6 @@
   "salary": "\u00a3150\u2013\u00a3170",
   "salary_min": null,
   "snippet": "Digital Project Executive Contract: 3 months Location: London Rate: Paying up to 180 a day Start: January 2027 The role We're looking for a highly organised Digital Project Executive to join a fast-paced consumer environment on an initial three-month contract. This is a hands-on\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
- "reed:57659804": {
-  "id": "reed:57659804",
-  "title": "Marketing Executive",
-  "company": "Tradewind Recruitment",
-  "location": "London",
-  "url": "https://www.reed.co.uk/jobs/marketing-executive/57659804",
-  "posted": "2026-12-08",
-  "source": "reed",
-  "salary": "\u00a330,000\u2013\u00a332,000",
-  "salary_min": 30000,
-  "snippet": "Marketing Executive Company: Tradewind Recruitment and SANZA Teaching Agency Reports to: CMO Overview The Marketing Executive will support the Chief Marketing Officer and wider team in delivering, managing, and optimising all marketing activity across Tradewind Recruitment, SANZ\u2026",
   "region": "L",
   "categories": [],
   "first_seen": "2026-12-13"
@@ -673,20 +487,20 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "reed:57623637": {
-  "id": "reed:57623637",
+ "reed:57691788": {
+  "id": "reed:57691788",
   "title": "PR and Social Media Executive",
   "company": "The Portfolio Group",
   "location": "London",
-  "url": "https://www.reed.co.uk/jobs/pr-and-social-media-executive/57623637",
-  "posted": "2026-11-30",
+  "url": "https://www.reed.co.uk/jobs/pr-and-social-media-executive/57691788",
+  "posted": "2026-12-16",
   "source": "reed",
   "salary": "\u00a332,000\u2013\u00a335,000",
   "salary_min": 32000,
   "snippet": "I'm currently recruiting on behalf of a well-established and growing professional services organisation that supports thousands of small businesses across the UK. They provide a wide range of business support services and are now looking to appoint a talented PR & Social Media E\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
  "reed:57677966": {
   "id": "reed:57677966",
@@ -718,6 +532,21 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
+ "reed:57690713": {
+  "id": "reed:57690713",
+  "title": "Marketing Assistant and Support",
+  "company": "BCT Resourcing ",
+  "location": "London",
+  "url": "https://www.reed.co.uk/jobs/marketing-assistant-and-support/57690713",
+  "posted": "2026-12-16",
+  "source": "reed",
+  "salary": "\u00a330,000",
+  "salary_min": 30000,
+  "snippet": "Position: Marketing Assistant and Support Location: London / Remote Salary: 25,000 - 30,000 per annum + benefits Marketing Assistant is required for one of our clients to be based in Central London / Remote. Responsibilities: Liaise with all departments with regards to marketing\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
  "reed:57662027": {
   "id": "reed:57662027",
   "title": "CRM Assistant",
@@ -731,40 +560,6 @@
   "snippet": "Our client, a highly regarded specialist professional services firm, is looking for a CRM professional to cover a period of planned parental leave (6-9 months). This is a varied, hands-on role that sits at the heart of how the firm manages its relationships and business developm\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-13"
- },
- "reed:57657566": {
-  "id": "reed:57657566",
-  "title": "Account Executive",
-  "company": "Redwood Publishing Recruitment",
-  "location": "London",
-  "url": "https://www.reed.co.uk/jobs/account-executive/57657566",
-  "posted": "2026-12-07",
-  "source": "reed",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Are you looking for a brilliant opportunity to bring your sales and customer engagement skills to a new level? Our client is a leading media trade brand, who publish multiple subscription-based publications, and they are looking to appoint an ambitious and successful Account Exe\u2026",
-  "region": "L",
-  "categories": [
-   "Client services"
-  ],
-  "first_seen": "2026-12-13"
- },
- "reed:57659859": {
-  "id": "reed:57659859",
-  "title": "Client Services Executive / Customer Success",
-  "company": "Bluetown",
-  "location": "East London",
-  "url": "https://www.reed.co.uk/jobs/client-services-executive-customer-success/57659859",
-  "posted": "2026-12-08",
-  "source": "reed",
-  "salary": "\u00a333,000",
-  "salary_min": 33000,
-  "snippet": "Job Title: Client Services Executive / Customer Success Location: Stratford, London Role Type: Hybrid - 3 days in the office and 2 days working remotely Salary: Up to 33,000 per annum (dependent on experience) Duration: Full Time, Permanent About Us At Bluetown, we provide innov\u2026",
-  "region": "L",
-  "categories": [
-   "Client services"
-  ],
   "first_seen": "2026-12-13"
  },
  "reed:57665121": {
@@ -799,27 +594,125 @@
   ],
   "first_seen": "2026-12-13"
  },
- "adzuna:5987233916": {
-  "id": "adzuna:5987233916",
-  "title": "Digital Marketing Executive",
-  "company": "The Opportunity Hub UK",
-  "location": "Central London, London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5987233916?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-03",
+ "reed:57657566": {
+  "id": "reed:57657566",
+  "title": "Account Executive",
+  "company": "Redwood Publishing Recruitment",
+  "location": "London",
+  "url": "https://www.reed.co.uk/jobs/account-executive/57657566",
+  "posted": "2026-12-07",
+  "source": "reed",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Are you looking for a brilliant opportunity to bring your sales and customer engagement skills to a new level? Our client is a leading media trade brand, who publish multiple subscription-based publications, and they are looking to appoint an ambitious and successful Account Exe\u2026",
+  "region": "L",
+  "categories": [
+   "Client services"
+  ],
+  "first_seen": "2026-12-13"
+ },
+ "reed:57670075": {
+  "id": "reed:57670075",
+  "title": "Account Executive",
+  "company": "Reed Talent Solutions",
+  "location": "London",
+  "url": "https://www.reed.co.uk/jobs/account-executive/57670075",
+  "posted": "2026-12-10",
+  "source": "reed",
+  "salary": "\u00a330,000\u2013\u00a337,500",
+  "salary_min": 30000,
+  "snippet": "Account Executive 30000 + 25% bonus Putney, London Hybrid, 3 days per week in the office At Clarion, our people are at the absolute heart of what we do. We\u2019re proud that our core values of PASSION , CARE , IMAGINATION , and TRUST define the way we carry out our work across all o\u2026",
+  "region": "L",
+  "categories": [
+   "Client services"
+  ],
+  "first_seen": "2026-12-20"
+ },
+ "reed:57684186": {
+  "id": "reed:57684186",
+  "title": "Key Account Executive",
+  "company": "Chambers and Partners",
+  "location": "London",
+  "url": "https://www.reed.co.uk/jobs/key-account-executive/57684186",
+  "posted": "2026-12-14",
+  "source": "reed",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Overview Salary: 45,000 - 50,000 base (OTE 85,000) (uncapped) Location: London (Hybrid, 3 days in office) We are looking for an experienced account manager with consistent success in expanding and retaining an existing portfolio of corporate B2B clients. Working within our Key A\u2026",
+  "region": "L",
+  "categories": [
+   "Client services"
+  ],
+  "first_seen": "2026-12-20"
+ },
+ "reed:57659859": {
+  "id": "reed:57659859",
+  "title": "Client Services Executive / Customer Success",
+  "company": "Bluetown",
+  "location": "East London",
+  "url": "https://www.reed.co.uk/jobs/client-services-executive-customer-success/57659859",
+  "posted": "2026-12-08",
+  "source": "reed",
+  "salary": "\u00a333,000",
+  "salary_min": 33000,
+  "snippet": "Job Title: Client Services Executive / Customer Success Location: Stratford, London Role Type: Hybrid - 3 days in the office and 2 days working remotely Salary: Up to 33,000 per annum (dependent on experience) Duration: Full Time, Permanent About Us At Bluetown, we provide innov\u2026",
+  "region": "L",
+  "categories": [
+   "Client services"
+  ],
+  "first_seen": "2026-12-13"
+ },
+ "adzuna:6008074469": {
+  "id": "adzuna:6008074469",
+  "title": "Livestock & Equine Marketing & Digital Assistant",
+  "company": "Zoetis",
+  "location": "Leatherhead, Surrey",
+  "url": "https://www.adzuna.co.uk/jobs/details/6008074469?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-17",
   "source": "adzuna",
-  "salary": "\u00a329,000\u2013\u00a332,000",
-  "salary_min": 29000,
-  "snippet": "Combine your scientific knowledge with digital marketing expertise in a role where you can help innovative businesses strengthen their online presence and achieve measurable results. Location: Fitzrovia, Central London Salary: \u00a329,000 - \u00a332,000 depending on experience Working Pa\u2026",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Job Title: Marketing and Digital Assistant Global Job Level: JL060 -1 Business Unit: Livestock & Equine Location: Leatherhead Reporting to: Marketing Manager Managed Resources - 0 FTE \u00a3x Budget The Marketing & Digital Assistant supports the delivery of marketing campaigns, digit\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
- "adzuna:5993447909": {
-  "id": "adzuna:5993447909",
+ "adzuna:6006716961": {
+  "id": "adzuna:6006716961",
+  "title": "Marketing Executive",
+  "company": "Cherry",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6006716961?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-16",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "A person who is curious about healthcare and loves working with people. What you will do Create and publish content to digital channels Assist with email marketing campaigns for lead generation Create and publish social media content Conduct research on competitors and industry \u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
+ "adzuna:5999682358": {
+  "id": "adzuna:5999682358",
+  "title": "Digital Marketing Executive (9-12month FTC)",
+  "company": "Anthem Consulting",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5999682358?se=4OB1I3T88RGDYYfaVJH30w&utm_medium=api&utm_source=50c0f0cd&v=4D9E0388D8ACB5595D352641B1C277BB84CB327B",
+  "posted": "2026-12-11",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "A growing and highly regarded law firm is looking for a Digital Marketing Executive to join its close-knit team on a 9-12 month FTC. You will be responsible for supporting digital marketing activity including email marketing, and content scheduling for the website. Key Duties of\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-13"
+ },
+ "adzuna:5993471275": {
+  "id": "adzuna:5993471275",
   "title": "Digital Marketing Executive",
   "company": "Urban Pubs and Bars Limited",
   "location": "Holborn, Central London",
-  "url": "https://www.adzuna.co.uk/jobs/land/ad/5993447909?se=yFOj0kH38RGuN8JhOJDfow&utm_medium=api&utm_source=50c0f0cd&v=4D316FDDBA82827067771596A773B7CE3A04CDAA",
+  "url": "https://www.adzuna.co.uk/jobs/details/5993471275?utm_medium=api&utm_source=50c0f0cd",
   "posted": "2026-12-07",
   "source": "adzuna",
   "salary": "\u00a334,999",
@@ -827,7 +720,7 @@
   "snippet": "Digital Marketing Executive \u2013 Urban Pubs & Bars \u2013 London Fixed-Term Contract \u2013 Maternity Cover Urban Pubs & Bars is the UK's fastest-growing hospitality company, with an exciting and diverse collection of iconic pubs, bars and restaurants across London. From neighbourhood favour\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
  "adzuna:5993598906": {
   "id": "adzuna:5993598906",
@@ -840,21 +733,6 @@
   "salary": null,
   "salary_min": null,
   "snippet": "Digital Marketing Executive \u2013 Urban Pubs & Bars \u2013 London Fixed-Term Contract \u2013 Maternity Cover Urban Pubs & Bars is the UK's fastest-growing hospitality company, with an exciting and diverse collection of iconic pubs, bars and restaurants across London. From neighbourhood favour\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
- "adzuna:6000478887": {
-  "id": "adzuna:6000478887",
-  "title": "Digital Marketing Executive",
-  "company": "Rainbow Trust Children's Charity",
-  "location": "Leatherhead, Surrey",
-  "url": "https://www.adzuna.co.uk/jobs/details/6000478887?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-12",
-  "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Digital Marketing Executive Up to \u00a327,000 excellent benefits Leatherhead, Surrey Join Rainbow Trust Children\u2019s Charity and play a vital role in ensuring our teams can support families facing the unimaginable, helping us make a real difference. We are looking to appoint a Digital\u2026",
   "region": "L",
   "categories": [],
   "first_seen": "2026-12-13"
@@ -874,27 +752,27 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "adzuna:5989014914": {
-  "id": "adzuna:5989014914",
-  "title": "Trainee Digital Marketing Executive",
-  "company": "The Opportunity Hub UK",
-  "location": "Central London, London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5989014914?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-04",
+ "adzuna:6003922066": {
+  "id": "adzuna:6003922066",
+  "title": "Digital Marketing Executive",
+  "company": "The FA",
+  "location": "Barn Hill, North West London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6003922066?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-14",
   "source": "adzuna",
-  "salary": "\u00a325,000",
-  "salary_min": 25000,
-  "snippet": "Apply your scientific knowledge to digital marketing campaigns that help innovative businesses reach new audiences. Location: Fitzrovia, Central London Salary: \u00a325,000 Working Pattern: Full-Time, Hybrid Working Employment Type: Permanent Company Overview The Opportunity Hub UK i\u2026",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Digital marketing is at the heart of how Wembley Stadium connects with its audiences. From creating memorable guest experiences and engaging fans to growing our digital reach and driving commercial success, our digital channels play a key role in everything we do. We're looking \u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
  "adzuna:5993577432": {
   "id": "adzuna:5993577432",
   "title": "Graduate Digital Marketing Executive",
   "company": "Optima Recruitment",
   "location": "Kingston Upon Thames, South West London",
-  "url": "https://www.adzuna.co.uk/jobs/land/ad/5993577432?se=yFOj0kH38RGuN8JhOJDfow&utm_medium=api&utm_source=50c0f0cd&v=CF10C0C4EB9B5B7767B36C2FAA1E45AF27E63743",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5993577432?se=4OB1I3T88RGDYYfaVJH30w&utm_medium=api&utm_source=50c0f0cd&v=CF10C0C4EB9B5B7767B36C2FAA1E45AF27E63743",
   "posted": "2026-12-07",
   "source": "adzuna",
   "salary": "\u00a330,000\u2013\u00a335,000",
@@ -924,7 +802,7 @@
   "title": "Digital Marketing Executive 12M FTC",
   "company": "Blue Legal",
   "location": "Broadgate, Central London",
-  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996517251?se=yFOj0kH38RGuN8JhOJDfow&utm_medium=api&utm_source=50c0f0cd&v=64E961A64B5C227AA63C84BF12E78DB64AF5E9BE",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5996517251?se=4OB1I3T88RGDYYfaVJH30w&utm_medium=api&utm_source=50c0f0cd&v=64E961A64B5C227AA63C84BF12E78DB64AF5E9BE",
   "posted": "2026-12-09",
   "source": "adzuna",
   "salary": "\u00a332,000\u2013\u00a338,000",
@@ -934,52 +812,37 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "adzuna:5999682358": {
-  "id": "adzuna:5999682358",
-  "title": "Digital Marketing Executive (9-12month FTC)",
-  "company": "Anthem Consulting",
-  "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5999682358?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-11",
+ "adzuna:6009523567": {
+  "id": "adzuna:6009523567",
+  "title": "Digital and Content Marketing Executive",
+  "company": "St John's School, Leatherhead",
+  "location": "Leatherhead, Surrey",
+  "url": "https://www.adzuna.co.uk/jobs/details/6009523567?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-18",
   "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "A growing and highly regarded law firm is looking for a Digital Marketing Executive to join its close-knit team on a 9-12 month FTC. You will be responsible for supporting digital marketing activity including email marketing, and content scheduling for the website. Key Duties of\u2026",
+  "salary": "\u00a333,400\u2013\u00a336,160",
+  "salary_min": 33400,
+  "snippet": "Are you a creative, digitally savvy marketer who loves bringing ideas to life and engaging audiences online? St John\u2019s School is looking for an enthusiastic Digital and Content Marketing Executive to join our Marketing and Communications team. This is an exciting opportunity to \u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
- "adzuna:5982520205": {
-  "id": "adzuna:5982520205",
-  "title": "Marketing Executive - Digital and Ecommerce",
-  "company": "Powerverse",
+ "adzuna:6006060294": {
+  "id": "adzuna:6006060294",
+  "title": "Digital Operations Coordinator",
+  "company": "Dr. Martens",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5982520205?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-11-29",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6006060294?se=4OB1I3T88RGDYYfaVJH30w&utm_medium=api&utm_source=50c0f0cd&v=3700544F77AD45DDDFECE9B85965025BCBB057FF",
+  "posted": "2026-12-16",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "Role Summary We\u2019re looking for a creative, commercially minded Marketing Executive to join the Powerverse team. It\u2019s an exciting time to come on board as we grow our direct-to-consumer brand, Raya Energy, launch our online charger store and take our rewards programme to the next\u2026",
+  "snippet": "Dr. Martens is more than a brand - it\u2019s a global icon with over 60 years of attitude, heritage, and cultural impact. We\u2019re a thriving, values\u2011driven business powered by diverse thinkers, bold doers, and people who bring their whole selves to work. If you\u2019re ready to make your ma\u2026",
   "region": "L",
   "categories": [
-   "Retail media"
+   "Programmatic / ad ops"
   ],
-  "first_seen": "2026-11-29"
- },
- "adzuna:5985420074": {
-  "id": "adzuna:5985420074",
-  "title": "Digital Content Executive",
-  "company": "C&M Travel Recruitment",
-  "location": "Richmond, West London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5985420074?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-01",
-  "source": "adzuna",
-  "salary": "\u00a328,000\u2013\u00a332,000",
-  "salary_min": 28000,
-  "snippet": "Digital Content Executive 28-32K . Highly successful travel business is looking to bring a new Digital Content Executive into their thriving Marketing team. This position will play an important part in maintaining and improving the company's online presence, ensuring the website\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
  "adzuna:5994442730": {
   "id": "adzuna:5994442730",
@@ -991,12 +854,27 @@
   "source": "adzuna",
   "salary": "\u00a318,000\u2013\u00a320,000",
   "salary_min": 18000,
-  "snippet": "Job Description : Job[MG1] title: Apprentice Account Executive Apprenticeship: Multi-Channel Marketer Salary: \u00a318,000 to \u00a320,000 depending on education or experience. Location: Putney, London[MG2] Working arrangement: 09:00 - 17:30 (Can offer flexi time). 3 days in office (Tues,\u2026",
+  "snippet": "Salary: \u00a318,000 to \u00a320,000 depending on education or experience. Location: Putney, London[MG2] Working arrangement: 09:00 - 17:30 (Can offer flexi time). 3 days in office (Tues, Weds, Thurs) and option to work at home on Monday and Friday Our client is looking for an enthusiasti\u2026",
   "region": "L",
   "categories": [
    "Client services"
   ],
   "first_seen": "2026-12-13"
+ },
+ "adzuna:6007101906": {
+  "id": "adzuna:6007101906",
+  "title": "SOCIAL MEDIA EXECUTIVE",
+  "company": "Little Dot Studios",
+  "location": "Spitalfields, East London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6007101906?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-16",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "SOCIAL MEDIA EXECUTIVE We Realise Potential in Your Story Based in the heart of Shoreditch, we are a multi-platform production company, social media agency, and digital media network and currently on the look out for two Social Media Executives to join our Agency team for a majo\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
  },
  "adzuna:6000049765": {
   "id": "adzuna:6000049765",
@@ -1012,23 +890,6 @@
   "region": "L",
   "categories": [],
   "first_seen": "2026-12-13"
- },
- "adzuna:5984831030": {
-  "id": "adzuna:5984831030",
-  "title": "Social Media Executive",
-  "company": "ICMP",
-  "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5984831030?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-01",
-  "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Own day-to-day social media management across multiple channels for two education brands. What you will do Manage core social channels including Instagram, TikTok, YouTube, Facebook and LinkedIn. Implement social media strategy to grow reach and engagement. Plan and schedule con\u2026",
-  "region": "L",
-  "categories": [
-   "Planning / strategy"
-  ],
-  "first_seen": "2026-12-06"
  },
  "adzuna:6002667575": {
   "id": "adzuna:6002667575",
@@ -1050,7 +911,7 @@
   "title": "Graduate Social Media Executive",
   "company": "Optima Recruitment",
   "location": "Kingston Upon Thames, South West London",
-  "url": "https://www.adzuna.co.uk/jobs/land/ad/5993577438?se=QOPw0kH38RGtX7yeciEipw&utm_medium=api&utm_source=50c0f0cd&v=CB6884166C14218DD48E0A3EE1B10739AB7B44D3",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5993577438?se=nGigI3T88RGg2rJYxGD7mg&utm_medium=api&utm_source=50c0f0cd&v=CB6884166C14218DD48E0A3EE1B10739AB7B44D3",
   "posted": "2026-12-07",
   "source": "adzuna",
   "salary": "\u00a330,000\u2013\u00a335,000",
@@ -1059,6 +920,21 @@
   "region": "L",
   "categories": [],
   "first_seen": "2026-12-13"
+ },
+ "adzuna:6007110377": {
+  "id": "adzuna:6007110377",
+  "title": "Content and Social Media Executive",
+  "company": "Maybourne",
+  "location": "Belgravia, South West London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6007110377?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-16",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "We are seeking an exceptional Content and Social Media Executive to join the Content and Social Media Executive team at our Corporate Office. Maybourne owns and manages Claridge's, The Connaught, The Berkeley, The Maybourne Beverly Hills, The Maybourne Riviera and The Emory \u2013 si\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
  },
  "adzuna:5993536117": {
   "id": "adzuna:5993536117",
@@ -1077,7 +953,7 @@
  },
  "adzuna:6002335218": {
   "id": "adzuna:6002335218",
-  "title": "Social Media Coordinator (12 Month FTC)",
+  "title": "Social Media Executive (12 Month FTC)",
   "company": "Christie's Company",
   "location": "London, UK",
   "url": "https://www.adzuna.co.uk/jobs/details/6002335218?utm_medium=api&utm_source=50c0f0cd",
@@ -1090,82 +966,65 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "adzuna:5989822716": {
-  "id": "adzuna:5989822716",
-  "title": "Social Media-Marketing Intern (6-month contract)",
-  "company": "NYX Agency",
+ "adzuna:6005468961": {
+  "id": "adzuna:6005468961",
+  "title": "Social Media Content Executive",
+  "company": "C&M Travel Recruitment",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5989822716?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-04",
+  "url": "https://www.adzuna.co.uk/jobs/details/6005468961?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-15",
   "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "THE ROLE NYX Agency is looking for a creative and driven Social Media Intern to join our London office. You will work alongside our wider team, supporting the social media strategy for some of the most exciting names in music and entertainment. This is a hands-on role where you'\u2026",
-  "region": "L",
-  "categories": [
-   "Planning / strategy"
-  ],
-  "first_seen": "2026-12-06"
- },
- "adzuna:5992240863": {
-  "id": "adzuna:5992240863",
-  "title": "Marketing Executive",
-  "company": "Insurance Insider",
-  "location": "Aldgate, Central London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5992240863?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-06",
-  "source": "adzuna",
-  "salary": "\u00a335,000",
+  "salary": "\u00a335,000\u2013\u00a338,000",
   "salary_min": 35000,
-  "snippet": "About Insurance Insider Insurance Insider is the leading provider of insights and analysis for the world\u2019s top insurers, distributors, service providers, and investors. Since 1996, we\u2019ve been helping clients uncover new business opportunities and protect against risks through ou\u2026",
+  "snippet": "Social Media Content Executive We're looking for a creative Social Media Content Executive to join this luxury, experiential travel company. If you love visual storytelling and producing engaging digital content, this is an opportunity to help shape how a luxury travel brand con\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
- "adzuna:5989014940": {
-  "id": "adzuna:5989014940",
-  "title": "Trainee PR & Digital Executive",
-  "company": "The Opportunity Hub UK",
-  "location": "Central London, London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5989014940?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-04",
-  "source": "adzuna",
-  "salary": "\u00a325,000",
-  "salary_min": 25000,
-  "snippet": "Begin a career in science communications, developing practical PR and digital marketing skills while supporting innovative organizations. Location: Fitzrovia, Central London Salary: \u00a325,000 Working Pattern: Full-Time, Hybrid Working Employment Type: Permanent Company Overview Th\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-06"
- },
- "adzuna:5998237383": {
-  "id": "adzuna:5998237383",
-  "title": "Marketing & Communications Executive (Test Role)",
-  "company": "Hirematic ",
-  "location": "Farringdon, Central London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5998237383?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-10",
-  "source": "adzuna",
-  "salary": "\u00a332,000\u2013\u00a336,000",
-  "salary_min": 32000,
-  "snippet": "We are looking for a proactive Marketing & Communications Executive to join our growing team in Central London. In this role, you will support the planning and execution of multi-channel marketing campaigns to drive brand awareness and customer engagement. (Note: This is a dummy\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
- "adzuna:5988621872": {
-  "id": "adzuna:5988621872",
-  "title": "Marketing Assistant",
-  "company": "Integral Memory Plc",
-  "location": "Stonebridge, North West London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5988621872?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-03",
+ "adzuna:6005139236": {
+  "id": "adzuna:6005139236",
+  "title": "Brand Marketing Assistant",
+  "company": "Casio Electronics Co. Limited",
+  "location": "Barn Hill, North West London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6005139236?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-15",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "About The Role We're building a new strategic marketing function within our marketing team, with the ambition to be excellent at marketing our full range of high-quality products. As our Marketing Assistant, you'll be the person who makes things happen on the ground. It's an ent\u2026",
+  "snippet": "Job Title: Brand Marketing Assistant Job Type: Permanent, Full Time (35 hours per week) Location: Hybrid - 2 days working from Head Office based in Wembley Park; 3 days working from home Reports to: Senior Content & Campaign Executive; dotted line to Brand Marketing & Partnershi\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
+ },
+ "adzuna:6005181881": {
+  "id": "adzuna:6005181881",
+  "title": "Marketing Assistant",
+  "company": "Wifinity",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6005181881?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-15",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "The right person is organised, commercially curious, and eager to learn how marketing drives business growth. What you will do Support multichannel marketing campaigns across email, web and social media Assist with Account-Based Marketing including research and campaign delivery\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
+ "adzuna:6003835254": {
+  "id": "adzuna:6003835254",
+  "title": "Marketing Assistant",
+  "company": "Adecco",
+  "location": "Farringdon, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6003835254?se=bpbhI3T88RGg2rJYxGD7mg&utm_medium=api&utm_source=50c0f0cd&v=5D145BDC83C26AB7D77E5F9C92A5E6EF0AF899AA",
+  "posted": "2026-12-14",
+  "source": "adzuna",
+  "salary": "\u00a334,278\u2013\u00a341,142",
+  "salary_min": 34278,
+  "snippet": "Junior Marketing Assistant / Marketing Assistant Location: White City, London (Hybrid Working) Salary: \u00a330,000-\u00a336,000 per annum equivalent/ Hourly Rate: \u00a316.48-\u00a319.78 per hour Hours: 35 hours per week, Monday to Friday Contract: Temporary Assignment, 6 months initially with pot\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
  },
  "adzuna:5996026665": {
   "id": "adzuna:5996026665",
@@ -1182,57 +1041,57 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "adzuna:5998813773": {
-  "id": "adzuna:5998813773",
+ "adzuna:6011012822": {
+  "id": "adzuna:6011012822",
+  "title": "Marketing Assistant",
+  "company": "Ben",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6011012822?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-19",
+  "source": "adzuna",
+  "salary": "\u00a328,000\u2013\u00a330,000",
+  "salary_min": 28000,
+  "snippet": "Our Mission Most people have no idea what benefits they actually have. And most of the teams running those benefits spend their week managing them in spreadsheets. Both of those are problems AI can help solve. Ben is the agentic benefits platform for global enterprise. One syste\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
+ "adzuna:6008070392": {
+  "id": "adzuna:6008070392",
+  "title": "Marketing Assistant - UMR",
+  "company": "Universal Music",
+  "location": "Kings Cross, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6008070392?se=bpbhI3T88RGg2rJYxGD7mg&utm_medium=api&utm_source=50c0f0cd&v=4D6EC5952F09CD996E2A55DAA429B4CB413B8BCE",
+  "posted": "2026-12-17",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "About UMR Universal Music Recordings (UMR) is the label responsible for ensuring the continued success of Universal Music Group\u2019s world class catalogue of recordings. We work with some of the most successful, innovative, timeless, and respected artists of all time, continuing to\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
+ "adzuna:5994442827": {
+  "id": "adzuna:5994442827",
   "title": "Email Marketing Assistant",
   "company": "Charles Tyrwhitt",
-  "location": "The City, Central London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5998813773?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-11",
-  "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "The Role Sitting within the Rest of World (ROW) CRM team, this role plays a key part in delivering impactful customer communications across global markets - a growing strategic focus for the business as we expand internationally. As the ROW Email Marketing Assistant, you'll supp\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
- "adzuna:5985466253": {
-  "id": "adzuna:5985466253",
-  "title": "Student Placement - Marketing Assistant",
-  "company": "Barbour And Sons",
-  "location": "Barnsbury, North London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5985466253?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-02",
-  "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "Position Overview: We are excited to announce that we have opened the application process for our Barbour Marketing Assistant Student Placement to join our UK & I Marketing team based in our London Showroom in Holford Mews. Working closely with the Marketing Operations Manager, \u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-06"
- },
- "adzuna:5986012792": {
-  "id": "adzuna:5986012792",
-  "title": "Marketing and Communication Assistant",
-  "company": "ClearSpace",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5986012792?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-02",
+  "url": "https://www.adzuna.co.uk/jobs/details/5994442827?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-08",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "At ClearSpace, we believe in reusability, in affordability driving disruption, and that no progress is real unless it is sustainable. Our company was founded in 2018 out of the realization that in-orbit servicing and space debris removal are vital services for the future of spac\u2026",
+  "snippet": "The Role: At Charles Tyrwhitt our purpose is to \u0093Make it easy for men to dress well\u0094. The primary purpose of the Email Marketing Assistant is to support the planning, delivery and reporting of BAU email marketing campaigns, owning the full end-to-end campaign execution process. \u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
  "adzuna:5994878199": {
   "id": "adzuna:5994878199",
   "title": "Marketing Business Assistant (10 Month FTC)",
   "company": "The Advocate Group",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/land/ad/5994878199?se=SI1X00H38RGuN8JhOJDfow&utm_medium=api&utm_source=50c0f0cd&v=BCFE0A20EB3A69B8532A57CA67509887BD8EDFB4",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5994878199?se=bpbhI3T88RGg2rJYxGD7mg&utm_medium=api&utm_source=50c0f0cd&v=BCFE0A20EB3A69B8532A57CA67509887BD8EDFB4",
   "posted": "2026-12-08",
   "source": "adzuna",
   "salary": null,
@@ -1241,21 +1100,6 @@
   "region": "L",
   "categories": [],
   "first_seen": "2026-12-13"
- },
- "adzuna:5987616911": {
-  "id": "adzuna:5987616911",
-  "title": "Marketing Coordinator",
-  "company": "Product Marketing Alliance",
-  "location": "Dalston, East London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5987616911?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-03",
-  "source": "adzuna",
-  "salary": "\u00a326,500\u2013\u00a330,000",
-  "salary_min": 26500,
-  "snippet": "When it comes to digital communities, The Alliance is leading the way. Product marketing, sales enablement, product-led growth, AI, customer success, CMOs, you name it, we\u2019re home to thriving communities for them all. We connect industry leaders and innovators through unparallel\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-06"
  },
  "adzuna:6000648958": {
   "id": "adzuna:6000648958",
@@ -1272,74 +1116,27 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "adzuna:5990951875": {
-  "id": "adzuna:5990951875",
-  "title": "Performance and Growth Marketing Executive",
-  "company": "Hyve Group Ltd",
+ "adzuna:6010976468": {
+  "id": "adzuna:6010976468",
+  "title": "Intern, Athlete & Tournament Marketing",
+  "company": "ATP Tour",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5990951875?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-05",
+  "url": "https://www.adzuna.co.uk/jobs/details/6010976468?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-19",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "Description Reports to: Head of Digital Performance Location: London, Paddington Job status: Full Time, Permanent A bit about us We\u2019re Hyve - organiser of the world\u2019s fastest-growing and most forward-thinking B2B events. As the chosen event partner to many of the world\u2019s leading\u2026",
+  "snippet": "Description The position of Athlete & Tournament Marketing Intern is for someone who genuinely understands the sports landscape and the way it works. We want ATP Players and Tournaments to benefit from industry-leading marketing support, giving them the ability to grow their aud\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
- },
- "adzuna:5994878192": {
-  "id": "adzuna:5994878192",
-  "title": "Marketing Executive (6 Month FTC)",
-  "company": "The Advocate Group",
-  "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/land/ad/5994878192?se=SI1X00H38RGuN8JhOJDfow&utm_medium=api&utm_source=50c0f0cd&v=0F6932B6404EAD52783B3A0527843AE34E6D062E",
-  "posted": "2026-12-08",
-  "source": "adzuna",
-  "salary": "\u00a325,000\u2013\u00a330,000",
-  "salary_min": 25000,
-  "snippet": "Marketing Executive London, Hybrid | Up to \u00a330,000 | 6 month FTC Are you a creative, hands-on marketer with a passion for the drinks and hospitality industry? The Advocate Group are excited to be partnering with a premium Italian coffee brand, recognised globally for its rich he\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
- "adzuna:5991416170": {
-  "id": "adzuna:5991416170",
-  "title": "Marketing & Events Co-ordinator",
-  "company": "Surrey Chambers of Commerce",
-  "location": "Woking, Surrey",
-  "url": "https://www.adzuna.co.uk/jobs/details/5991416170?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-05",
-  "source": "adzuna",
-  "salary": "\u00a324,000\u2013\u00a326,000",
-  "salary_min": 24000,
-  "snippet": "Reporting to: Events & Marketing Manager Location : Hybrid working, based in Woking (office-based Tuesday to Thursday, with the opportunity to work from home on Mondays and Fridays, subject to business needs) Contract : Full-time, permanent, Monday to Friday, with some evening e\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-06"
- },
- "adzuna:6000996765": {
-  "id": "adzuna:6000996765",
-  "title": "Marcom Planning & Operations Intern",
-  "company": "Richemont",
-  "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/6000996765?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-12",
-  "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "The story of Cartier is founded on audacity and passion. For more than 170 years we have embraced a bold, pioneering spirit that continues to inspire our teams across all M\u00e9tiers from our boutiques to our workshops and corporate offices. Our 9000 colleagues of 105 nationalities \u2026",
-  "region": "L",
-  "categories": [
-   "Planning / strategy"
-  ],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
  "adzuna:5995817613": {
   "id": "adzuna:5995817613",
   "title": "Marketing Coordinator",
   "company": "Mandarin Oriental Hyde Park Limited",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/land/ad/5995817613?se=SI1X00H38RGuN8JhOJDfow&utm_medium=api&utm_source=50c0f0cd&v=CF847FDC2CBF810A7400B24CEB1BC302E21E8D4B",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/5995817613?se=bpbhI3T88RGg2rJYxGD7mg&utm_medium=api&utm_source=50c0f0cd&v=CF847FDC2CBF810A7400B24CEB1BC302E21E8D4B",
   "posted": "2026-12-09",
   "source": "adzuna",
   "salary": "\u00a3360",
@@ -1349,87 +1146,105 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "adzuna:5989840059": {
-  "id": "adzuna:5989840059",
-  "title": "SEO Executive",
-  "company": "Elder",
+ "adzuna:6003897404": {
+  "id": "adzuna:6003897404",
+  "title": "Marketing Executive",
+  "company": "C&M Travel Recruitment",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5989840059?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-04",
+  "url": "https://www.adzuna.co.uk/jobs/details/6003897404?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-14",
   "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "SEO Executive Salary: \u00a328,000 - \u00a335,000 (based on experience) Location: Old Street, London \u2013 Hybrid, 2 days/week in the office Right to work: An indefinite right to work in the UK is required. We don't sponsor visas for this role . About us Elder is a dynamic scale-up revolution\u2026",
+  "salary": "\u00a332,000\u2013\u00a336,500",
+  "salary_min": 32000,
+  "snippet": "Marketing Executive, 32K \u2013 36.5K London (hybrid). We are seeking an imaginative and well-organised marketing professional to oversee digital communications for two established travel brands, covering both consumer and trade audiences. Responsibilities will include managing socia\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
- "adzuna:5995817544": {
-  "id": "adzuna:5995817544",
-  "title": "Account Executive, SEO & GEO",
-  "company": "Jobgether",
-  "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5995817544?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-09",
+ "adzuna:6011572364": {
+  "id": "adzuna:6011572364",
+  "title": "Performance Marketing Executive - Paid Social",
+  "company": "Charles Tyrwhitt",
+  "location": "The City, Central London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6011572364?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-19",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for an Account Executive, SEO & GEO based in United Kingdom. We are seeking a results-driven SEO & GEO professional to lead strategic relationships with en\u2026",
+  "snippet": "The Role As a Performance Marketing Executive, you will be supporting the planning, execution, and optimisation of paid media activity across META and other Social Media Channels. This is a hands-on, performance focused role, ideal for someone who enjoys working with data, testi\u2026",
   "region": "L",
   "categories": [
-   "Client services"
+   "Paid social",
+   "Paid search / PPC"
   ],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
- "adzuna:6000465876": {
-  "id": "adzuna:6000465876",
-  "title": "Performance Media Executive - App",
-  "company": "Experian",
+ "adzuna:6011004916": {
+  "id": "adzuna:6011004916",
+  "title": "Performance Marketing Executive (Social)",
+  "company": "Ticketmaster",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/6000465876?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-12",
+  "url": "https://www.adzuna.co.uk/jobs/details/6011004916?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-19",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "Job Description App Marketing Specialist Reporting to the Paid Media Lead, you will drive Experian's app marketing strategy across Google, Apple and paid social. You will run app campaigns, guide how app performance is measured and reported, and help define and grow the team's a\u2026",
+  "snippet": "Job Summary: Location : London, United Kingdom Division : Ticketmaster International Line Manager : Performance Marketing Manager (Social & Programmatic) Working Hours : Permanent/FT (40 hours per week) THE TEAM Ticketmaster International, a Live Nation Entertainment company, is\u2026",
   "region": "L",
   "categories": [
    "Paid search / PPC"
   ],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
- "adzuna:6000465884": {
-  "id": "adzuna:6000465884",
-  "title": "Performance Media Executive - Programmatic",
-  "company": "Experian",
+ "adzuna:6011005052": {
+  "id": "adzuna:6011005052",
+  "title": "Social Media Analyst",
+  "company": "Turner Broadcasting System Europe Limited",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/6000465884?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-12",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6011005052?se=2Pg8JHT88RGDYYfaVJH30w&utm_medium=api&utm_source=50c0f0cd&v=21ED11DA42CDD5869BECEE25FF62411EA2B239C7",
+  "posted": "2026-12-19",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "Job Description Programmatic and Partnerships Manager We're bringing our paid media in-house, and we're looking for a Programmatic and Partnerships Executive reporting into the Performance lead. You will manage two things: our programmatic activity on DV360 (including YouTube) a\u2026",
+  "snippet": "Storytelling is, and will always be, the heart of what we do at Skydance. Our vision is to build a thriving entertainment ecosystem where stories and worlds are imagined, brought to life and experienced. We create for every age and audience, anchored by the strength of our conte\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
+ "adzuna:6005382651": {
+  "id": "adzuna:6005382651",
+  "title": "Performance Media Executive - Programmatic",
+  "company": "Experian",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6005382651?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-15",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Job Description We're bringing our paid media in-house, and we're looking for a Performance Media Executive-Programmatic reporting into the Performance lead. You will manage two things: our programmatic activity on DV360 (including YouTube) and our partnerships with other brands\u2026",
   "region": "L",
   "categories": [
    "Paid search / PPC",
    "Programmatic / ad ops"
   ],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  },
- "adzuna:5986008485": {
-  "id": "adzuna:5986008485",
-  "title": "Media Agency Executive",
-  "company": "dunnhumby",
+ "adzuna:6005383034": {
+  "id": "adzuna:6005383034",
+  "title": "Performance Media Executive - App",
+  "company": "Experian",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5986008485?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-02",
+  "url": "https://www.adzuna.co.uk/jobs/details/6005383034?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-15",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": ". Media Agency Executive London, UK | Full-time | Hybrid About dunnhumby dunnhumby is the global leader in Customer Data Science, helping the world's most ambitious retailers and brands put the customer at the heart of every decision. With nearly 3,000 experts across Europe, Asi\u2026",
+  "snippet": "Job Description Reporting to the Paid Media Lead, you will drive Experian's app marketing strategy across Google, Apple and paid social. You will run app campaigns, guide how app performance is measured and reported, and help define and grow the team's app capabilities. What you\u2026",
   "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-06"
+  "categories": [
+   "Paid search / PPC"
+  ],
+  "first_seen": "2026-12-20"
  },
  "adzuna:5993889271": {
   "id": "adzuna:5993889271",
@@ -1446,6 +1261,21 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
+ "adzuna:6006477015": {
+  "id": "adzuna:6006477015",
+  "title": "Regional Digital Media & Content Executive \u2013 UK & EU",
+  "company": "COYA",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6006477015?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-16",
+  "source": "adzuna",
+  "salary": "\u00a336,837",
+  "salary_min": 36837,
+  "snippet": "Join the COYA Family! COYA is a luxury lifestyle group with two iconic London venues in Mayfair and the City of London, alongside stunning international locations including Dubai, Barcelona, Ibiza, Monte Carlo, Marbella and more. At COYA, our teams are like family. We are passio\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
  "adzuna:5997278341": {
   "id": "adzuna:5997278341",
   "title": "Global Account Executive at United Media",
@@ -1461,21 +1291,6 @@
   "categories": [
    "Client services"
   ],
-  "first_seen": "2026-12-13"
- },
- "adzuna:6001003097": {
-  "id": "adzuna:6001003097",
-  "title": "Academy Media Intern",
-  "company": "EFL",
-  "location": "Harlington, Hayes",
-  "url": "https://www.adzuna.co.uk/jobs/land/ad/6001003097?se=yk0t1EH38RGtX7yeciEipw&utm_medium=api&utm_source=50c0f0cd&v=F02B1440B1DB179F7ED67BC98FD0F3CFF5CEC450",
-  "posted": "2026-12-12",
-  "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "We're looking for a creative Media Executive to lead the production of content for our Academy's social media channels. Working in line with the club's wider communications and content strategy, you will tell the story of our Academy's progress, showcasing our young players and \u2026",
-  "region": "L",
-  "categories": [],
   "first_seen": "2026-12-13"
  },
  "adzuna:5991923143": {
@@ -1495,6 +1310,57 @@
   ],
   "first_seen": "2026-12-13"
  },
+ "adzuna:5992196445": {
+  "id": "adzuna:5992196445",
+  "title": "Account Executive - Corporate Communications",
+  "company": "FLEHILUK Fleishman Hillard",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/5992196445?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-06",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Agency: FleishmanHillard Job Function: Communications and PR Job Subfunction: Public Relations Job Description: If y ou\u2019re looking to continue your communications career in an award-winning global agency, then this might just be the role for you! Why FleishmanHillard? We have be\u2026",
+  "region": "L",
+  "categories": [
+   "Client services"
+  ],
+  "first_seen": "2026-12-20"
+ },
+ "adzuna:6010985649": {
+  "id": "adzuna:6010985649",
+  "title": "Account Executive, Digital / Social",
+  "company": "Zeno Group",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6010985649?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-19",
+  "source": "adzuna",
+  "salary": "\u00a330,000\u2013\u00a332,000",
+  "salary_min": 30000,
+  "snippet": "Zeno Group is the fiercely independent and global, integrated communications agency, born from PR. We bring together the boldest and brightest talent to help clients across industries and sectors unleash the power of strategic communications. Guided by our \"Fearless Pursuit of t\u2026",
+  "region": "L",
+  "categories": [
+   "Client services"
+  ],
+  "first_seen": "2026-12-20"
+ },
+ "adzuna:6005527757": {
+  "id": "adzuna:6005527757",
+  "title": "Account Executive, Marketing Services and Technology (United Kingdom)",
+  "company": "MarketFully",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6005527757?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-15",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Where: London, remote with one day a week in our London office Type: Full time, permanent Reports to: SVP, Head of Sales About MarketFully MarketFully helps ambitious brands grow in every market they operate in. Our group brings together Key Content (multilingual and global cont\u2026",
+  "region": "L",
+  "categories": [
+   "Client services"
+  ],
+  "first_seen": "2026-12-20"
+ },
  "adzuna:5997280175": {
   "id": "adzuna:5997280175",
   "title": "Account Executive - Influencer Marketing",
@@ -1511,6 +1377,23 @@
    "Client services"
   ],
   "first_seen": "2026-12-13"
+ },
+ "adzuna:6003835251": {
+  "id": "adzuna:6003835251",
+  "title": "Marketing Account Executive",
+  "company": "Cottrell Moore Ltd",
+  "location": "Shoreditch, East London",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6003835251?se=kJKkJHT88RGg2rJYxGD7mg&utm_medium=api&utm_source=50c0f0cd&v=4843AA042021F611406E7B308B350E3C457C565A",
+  "posted": "2026-12-14",
+  "source": "adzuna",
+  "salary": "\u00a328,000\u2013\u00a330,000",
+  "salary_min": 28000,
+  "snippet": "Marketing Account Executive Location: Shoreditch, London Salary: \u00a328-30,000 per annum Hours: Monday - Friday 9:00am - 5:30pm (3 days the Shoreditch office/2 days working remote) We\u2019re looking for a proactive and detail-driven Marketing Account Executive to join this Shoreditch b\u2026",
+  "region": "L",
+  "categories": [
+   "Client services"
+  ],
+  "first_seen": "2026-12-20"
  },
  "adzuna:6001005147": {
   "id": "adzuna:6001005147",
@@ -1546,35 +1429,35 @@
   ],
   "first_seen": "2026-12-13"
  },
- "adzuna:5985988875": {
-  "id": "adzuna:5985988875",
-  "title": "Intern, Digital Marketing",
-  "company": "ATP Tour",
-  "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5985988875?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-02",
+ "adzuna:6009524877": {
+  "id": "adzuna:6009524877",
+  "title": "Marketing Intern",
+  "company": "Winch",
+  "location": "Putney, South West London",
+  "url": "https://www.adzuna.co.uk/jobs/details/6009524877?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-18",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "Description The Digital Marketing Intern will help bring the ATP Tour, our players and our tournaments to life across our social media platforms through culturally relevant social content that feels authentic, timely and platform-native. They will also support the ATP Tour Edito\u2026",
+  "snippet": "Marketing Intern Join our talented, creative and driven marketing team of four for a paid, six-month, internship in our Putney studio. What is the purpose of the role? Join our talented, creative and driven marketing team of four for a paid, six-month, internship in our Putney s\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
- "adzuna:5983465098": {
-  "id": "adzuna:5983465098",
-  "title": "Junior Social Media Photographer",
-  "company": "re:act marketing ltd",
+ "adzuna:6008076068": {
+  "id": "adzuna:6008076068",
+  "title": "Brand Operations Assistant",
+  "company": "Disturbia",
   "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5983465098?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-11-30",
+  "url": "https://www.adzuna.co.uk/jobs/land/ad/6008076068?se=lB7dJHT88RGyXvd8pZbabg&utm_medium=api&utm_source=50c0f0cd&v=99794678B7D600B432BB20CE6232B3DF71AFCEF7",
+  "posted": "2026-12-17",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "A little about us: Want to work for a disruptive digital marketing agency in the heart of London? re:act was founded by two global FMCG marketers with experience in Health & Beauty, Gaming, Food & Drink and Technology and since 2019 re:act marketing has grown from a team of 2 to\u2026",
+  "snippet": "We are Disturbia; a UK based fashion and lifestyle brand for the people who play on the outskirts of mainstream; we celebrate the unusual, the quirky and the people who are gloriously themselves. Our passions span folklore to psychodelia; magical fairytales to poison gardens, hi\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
  "adzuna:6002335246": {
   "id": "adzuna:6002335246",
@@ -1591,20 +1474,20 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
- "adzuna:5984867097": {
-  "id": "adzuna:5984867097",
+ "adzuna:6011782740": {
+  "id": "adzuna:6011782740",
   "title": "Marketing Apprentice",
-  "company": "QA",
-  "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/5984867097?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-01",
+  "company": "Hollywood Bowl Group",
+  "location": "Hemel Hempstead, Hertfordshire",
+  "url": "https://www.adzuna.co.uk/jobs/details/6011782740?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-20",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "Lashan Digital are seeking a Multi-Channel Marketer Apprentice. You will help reach housing, social care and retail leaders across web, LinkedIn, email, events and search. Much of what we do is technical. Your job is to turn it into clear, well-written content and visuals that b\u2026",
+  "snippet": "About the role Are you looking to kick-start your career in marketing and gain valuable hands-on experience? Do you have a creative mindset, a passion for all things marketing and an interest in what makes customers tick? Are you looking to join a fun, people-focused company wit\u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-06"
+  "first_seen": "2026-12-20"
  },
  "adzuna:5991922735": {
   "id": "adzuna:5991922735",
@@ -1636,6 +1519,21 @@
   "categories": [],
   "first_seen": "2026-12-06"
  },
+ "adzuna:6002337491": {
+  "id": "adzuna:6002337491",
+  "title": "Growth and Marketing Intern",
+  "company": "Odin",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6002337491?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-13",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Private markets have never had a brand people genuinely love. Come and help us build the first one. Almost every platform in private markets looks and sounds like B2B SaaS. Built to match the way most people invest: safe, optimising for broad appeal and rarely contrarian. We wan\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
  "adzuna:5999845927": {
   "id": "adzuna:5999845927",
   "title": "Marketing Intern (Demand Generation)",
@@ -1651,6 +1549,21 @@
   "categories": [],
   "first_seen": "2026-12-13"
  },
+ "adzuna:6011338603": {
+  "id": "adzuna:6011338603",
+  "title": "Multi-Channel Marketing Apprentice",
+  "company": "Apprentify Group",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6011338603?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-19",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "A creative, enthusiastic person interested in digital marketing and storytelling who wants to make a difference. What you will do Support social media content creation and scheduling Help develop engaging posts and videos Create graphics and written content for campaigns What th\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
  "adzuna:5995806996": {
   "id": "adzuna:5995806996",
   "title": "Marketing Intern (Demand Generation) (Located in London)",
@@ -1662,21 +1575,6 @@
   "salary": null,
   "salary_min": null,
   "snippet": "To learn more about our team and office culture in England (UK), visit the following links. Careers Page: https://www.knowbe4.com/careers/locations/york LinkedIn : https://www.linkedin.com/company/knowbe4/life/uk/ Location: London, United Kingdom Duration: 3 months Summer 2027 T\u2026",
-  "region": "L",
-  "categories": [],
-  "first_seen": "2026-12-13"
- },
- "adzuna:6000975980": {
-  "id": "adzuna:6000975980",
-  "title": "Nike, Inc. UK & Ireland Marketing Internship",
-  "company": "Nike",
-  "location": "London, UK",
-  "url": "https://www.adzuna.co.uk/jobs/details/6000975980?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-12",
-  "source": "adzuna",
-  "salary": null,
-  "salary_min": null,
-  "snippet": "WHO WE ARE LOOKING FOR We are looking for motivated students to bring fresh ideas and energy to Nike\u2019s London Office. If you are a game changer with a passion for sport and culture, a real understanding of what drives today\u2019s consumer, and a desire to make a change in the future\u2026",
   "region": "L",
   "categories": [],
   "first_seen": "2026-12-13"
@@ -1698,6 +1596,21 @@
   ],
   "first_seen": "2026-12-13"
  },
+ "adzuna:6007459299": {
+  "id": "adzuna:6007459299",
+  "title": "Fieldfisher Apprenticeship Insight Evening 2027 \u2013 London",
+  "company": "Fieldfisher",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6007459299?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-17",
+  "source": "adzuna",
+  "salary": null,
+  "salary_min": null,
+  "snippet": "Discover where an apprenticeship at Fieldfisher could take you Open to IT, Marketing and Solicitor apprenticeships To celebrate National Apprenticeship Week, our Early Careers team is delighted to invite students and aspiring apprentices to apply for one of our Apprenticeship In\u2026",
+  "region": "L",
+  "categories": [],
+  "first_seen": "2026-12-20"
+ },
  "adzuna:5992190485": {
   "id": "adzuna:5992190485",
   "title": "2027 Summer Internship July to Dec (6 Months) - Data Science & Marketing Effectiveness, London",
@@ -1713,19 +1626,19 @@
   "categories": [],
   "first_seen": "2026-12-06"
  },
- "adzuna:5990411886": {
-  "id": "adzuna:5990411886",
-  "title": "Coordinator (Mandarin Speaking), Influencer Marketing",
-  "company": "Pulse Power Holding GmbH",
-  "location": "Oxford Circus, Central London",
-  "url": "https://www.adzuna.co.uk/jobs/details/5990411886?utm_medium=api&utm_source=50c0f0cd",
-  "posted": "2026-12-05",
+ "adzuna:6006159470": {
+  "id": "adzuna:6006159470",
+  "title": "2027 Apprenticeship, Level 4 Project Management with Marketing and Events Focus",
+  "company": "FTI Consulting",
+  "location": "London, UK",
+  "url": "https://www.adzuna.co.uk/jobs/details/6006159470?utm_medium=api&utm_source=50c0f0cd",
+  "posted": "2026-12-16",
   "source": "adzuna",
   "salary": null,
   "salary_min": null,
-  "snippet": "Short title Plan and run influencer marketing campaigns Introduction Are you passionate about influencer marketing and want to take your career to the next level? As an Intern in Influencer Marketing at Pulse Advertising, you have every opportunity to succeed. In your role, you'\u2026",
+  "snippet": "Who We Are FTI Consulting is the leading global expert firm for organizations facing crisis and transformation. We work with many of the world\u2019s top multinational corporations, law firms, banks and private equity firms on their most important issues to deliver impact that makes \u2026",
   "region": "L",
   "categories": [],
-  "first_seen": "2026-12-13"
+  "first_seen": "2026-12-20"
  }
 }
